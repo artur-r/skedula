@@ -15,8 +15,21 @@
     <div class="container mt-5 p-5 border border-primary">
 
         <div class="d-grid gap-3 col-6 mx-auto">
+            <?php
+                include_once("../function/conexao.php");
 
-            <form action="../function/cadastrarservico.php" method="post" enctype="multipart/form-data">
+                $acao        =  $_GET['acao']    ?? "cadastrar";
+                $nome        =  $_GET['nome']    ?? ""; 
+                $idServico   =  $_GET['id']      ?? ""; 
+                $preco       =  $_GET['preco']   ?? "";
+                $duracao     =  $_GET['duracao'] ?? "";
+
+                if ($acao == "cadastrar"){ 
+                    echo "<form action='../function/cadastrarservico.php?acao=cadastrar' method='post' enctype='multipart/form-data'>";
+                }else { 
+                    echo "<form action='../function/cadastrarservico.php?acao=editar&id=$idServico' method='post' enctype='multipart/form-data'>";
+                }
+            ?>
 
                 <div class="mb-3">
                     <label for="nomeServico">Nome do serviço:</label>
@@ -25,7 +38,7 @@
                 <div class="mb-3">
                     <label for="selectDuracao">Duração do serviço:</label>
                     <select class="form-select" name="duracao">
-                        echo "<option disabled selected>Selecione uma duração</option>";
+                    <option disabled selected>Selecione uma duração</option>
                         <?php
 
                         for ($i = 5; $i <= 120; $i += 5) {
@@ -50,7 +63,17 @@
                     <input type="file" name="imagem" class="form-control" accept="image/*" id="inputGroupFile02">
                 </div>
 
-                <input type="submit" value="Cadastrar">
+                 <?php
+                include_once("../function/conexao.php");
+
+                $acao = $_GET['acao'] ?? "cadastrar";
+
+                if ($acao == "cadastrar"){ 
+                    echo " <button type='submit' class='btn btn-success'>Cadastrar</button>";
+                }else { 
+                    echo " <button type='submit' class='btn btn-primary'>Editar</button>";
+                }
+            ?>
 
             </form>
         </div>
