@@ -13,7 +13,7 @@
 <body class="bg-custom">
 
   <form action="">
-    <div class="container pt-5">
+    <div class="container py-5">
       <p class="display-7 bg-purple border border-primary p-3 text-light" style="border-radius:10px;">SERVIÇOS
       <ol></ol>
       </p>
@@ -65,13 +65,13 @@
             ?>
           </table>
 
-          <a href="cadastroServico.php" class="btn btn-success border border-success">Cadastrar serviço</a>
+          <a href="cadastroServico.php" class="btn btn-success btn-lg border border-success">Cadastrar serviço</a>
 
 
         </div>
       </form>
 
-      <button type="button" class="btn btn-info mt-3"><a href="menu.php">Voltar</a></button>
+      <button type="button" class="btn btn-info btn-lg mt-4"><a href="menu.php">Voltar</a></button>
     </div>
 
 

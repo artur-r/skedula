@@ -12,8 +12,8 @@
 <body class="bg-custom">
 
 
-  <div class="container pt-5">
-    <p class="display-7 bg-purple border border-primary p-3 text-light" style="border-radius:10px;">Perfeito! Primeiro, selecione o dia desejado</p>
+  <div class="container py-5">
+    <p class="display-7 bg-purple border border-primary p-3 mb-4 text-light" style="border-radius:10px;">Perfeito! Primeiro, selecione o dia desejado</p>
 
     <?php
 
@@ -217,7 +217,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous">
     </script>
 
-    <button type="button" class="btn btn-info"><a href="javascript:history.back()">Voltar</a></button>
+    <button type="button" class="btn btn-info btn-lg mt-4"><a href="javascript:history.back()">Voltar</a></button>
   </div>
 </body>
 

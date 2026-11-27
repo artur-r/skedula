@@ -72,7 +72,7 @@
     </table>
     </div>
 
-    <button type="button" class="btn btn-info mt-3"><a href="menu.php">Voltar</a></button>
+    <button type="button" class="btn btn-info btn-lg mt-4"><a href="menu.php">Voltar</a></button>
     </div>
 
 </body>

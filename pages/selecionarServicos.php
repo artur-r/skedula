@@ -11,9 +11,8 @@
 
 <body class="bg-custom">
 
-    <div class="container pt-5">
-        <p class="display-7 bg-purple border border-primary p-3 text-light" style="border-radius:10px;">Agora. Selecione um serviço e um horário de sua disponibilidade</p>
-
+    <div class="container py-5">
+        <p class="display-7 bg-purple border border-primary p-3 mb-4 text-light" style="border-radius:10px;">Agora. Selecione um serviço e um horário de sua disponibilidade</p>
 
             <div class="row">
                 <?php
@@ -27,7 +26,7 @@
                 while ($resultado = mysqli_fetch_assoc($consulta)) {
                     echo "
                         
-                        <div class='col-6 col-md-4 mb-3'> 
+                        <div class='col-6 col-md-4 mb-4'> 
 
                         <a href=datas.php?servico=".$resultado['id']." class='text-decoration-none'>
                     <div id ='boxServico' class='container-fluid border border-primary pt-3 p-2 card' >
@@ -43,20 +42,13 @@
 
                 ?>
 
-        </form>
+            </div>
 
+    <button type="button" class="btn btn-info btn-lg mt-4"><a href="menu.php">Voltar</a></button>
     </div>
-    </div>
-
-
-
-
-
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous">
     </script>
-
-    <button type="button" class="btn btn-info"><a href="menu.php">Voltar</a></button>
 
 </body>
 

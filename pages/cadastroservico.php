@@ -12,9 +12,10 @@
 <body class="bg-custom">
 
     <!-- Princial -->
-    <div class="container mt-5 p-5 border border-primary card">
+    <div class="container py-5">
+    <div class="card p-4 p-md-5">
 
-        <div class="d-grid gap-3 col-6 mx-auto">
+        <div class="d-grid gap-3 col-12 col-md-8 mx-auto">
             <?php
                 include_once("../function/conexao.php");
 
@@ -69,22 +70,21 @@
                 $acao = $_GET['acao'] ?? "cadastrar";
 
                 if ($acao == "cadastrar"){ 
-                    echo " <button type='submit' class='btn btn-success'>Cadastrar</button>";
+                    echo " <button type='submit' class='btn btn-success btn-lg'>Cadastrar</button>";
                 }else { 
-                    echo " <button type='submit' class='btn btn-primary'>Editar</button>";
+                    echo " <button type='submit' class='btn btn-primary btn-lg'>Editar</button>";
                 }
             ?>
 
             </form>
         </div>
-
+        <button type="button" class="btn btn-info btn-lg mt-4"><a href="javascript:history.back()">Voltar</a></button>
+    </div>
     </div>
 
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous">
     </script>
-
-    <button type="button" class="btn btn-info"><a href="javascript:history.back()">Voltar</a></button>
 
 </body>
 

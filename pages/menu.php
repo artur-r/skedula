@@ -12,17 +12,17 @@
 <body class="bg-custom">
 
   <form action="">
-    <div class="container pt-5">
-      <div class="card p-4">
-      <p class="display-7 bg-purple border border-primary p-3 text-light" style="border-radius:10px;">Olá! Seja bem vindo ao sistema de agendamento<br>Primeiro, selecione a opção desejada:</p>
+    <div class="container py-5">
+      <div class="card p-4 p-md-5">
+      <p class="display-7 bg-purple border border-primary p-3 mb-4 text-light" style="border-radius:10px;">Olá! Seja bem vindo ao sistema de agendamento<br>Primeiro, selecione a opção desejada:</p>
 
       <form>
-      <div class="d-grid gap-2">
+      <div class="d-grid gap-3">
 
-      <a href="selecionarServicos.php" class="btn btn-link border border-primary">Agendar horário</a>
-      <a href="cancelamento.php" class="btn btn-link border border-primary">Cancelar agendamento</a>
-      <a href="servicos.php" class="btn btn-link border border-primary">Serviços</a>
-      <a href="relatorios.php" class="btn btn-link border border-primary">Tirar relatórios</a>
+      <a href="selecionarServicos.php" class="btn btn-link btn-lg border border-primary">Agendar horário</a>
+      <a href="cancelamento.php" class="btn btn-link btn-lg border border-primary">Cancelar agendamento</a>
+      <a href="servicos.php" class="btn btn-link btn-lg border border-primary">Serviços</a>
+      <a href="relatorios.php" class="btn btn-link btn-lg border border-primary">Tirar relatórios</a>
 
       </div>
       </form>

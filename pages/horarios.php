@@ -13,10 +13,10 @@
 <body class="bg-custom">
 
 
-  <div class="container pt-5 horarios">
+  <div class="container py-5 horarios">
+    <p class="display-7 bg-purple border border-primary p-3 mb-4 text-light" style="border-radius:10px;">Escolha um horário disponível</p>
 
-
-    <div class="d-grid gap-3 col-6 mx-auto">
+    <div class="d-grid gap-3 col-12 col-md-8 mx-auto">
       <?php
 
       include_once("../function/conexao.php");
@@ -88,7 +88,7 @@
      
 
       
-        $('button').click(function() {
+        $('button[horario]').click(function() {
           var horario = $(this).attr('horario');
           var url = '../function/agendar.php?diaAtualSemana=<?php echo $diaAtualSemana;?>
            &diaMes=<?php echo $diaMes;?>
@@ -159,7 +159,8 @@
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"></script>
 
 
-    <button type="button" class="btn btn-info"><a href="javascript:history.back()">Voltar</a></button>
+    <button type="button" class="btn btn-info btn-lg mt-4"><a href="javascript:history.back()">Voltar</a></button>
+  </div>
 
 </body>
 

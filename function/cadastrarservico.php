@@ -35,7 +35,7 @@ if (isset($_FILES["imagem"]) && !empty($_FILES["imagem"])) {
 
 if ($acao == "cadastrar") {
     $sqlInsert = mysqli_query($conn, "INSERT INTO servicos (nome_servico, duracao, preco, imagem_servico) VALUES ('$nomeServico', '$duracao', '$preco', '$imagem')");
-    if ($sql) {
+    if ($sqlInsert) {
         echo "
                 <div class='container pt-5'>
                    <p class='display-7 border border-primary p-1 text-light' style='border-radius:10px;'>Cadastro de serviço concluído.</p>
@@ -73,7 +73,7 @@ if ($acao == "cadastrar") {
 ?>
 
     <div class="container">
-        <button type="button" class="btn btn-info mt-3"><a href="../pages/servicos.php">Voltar</a></button>
+        <button type="button" class="btn btn-info btn-lg mt-4"><a href="../pages/servicos.php">Voltar</a></button>
     </div>
 </body>
 
