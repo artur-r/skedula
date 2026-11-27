@@ -12,11 +12,12 @@
 <body class="bg-custom">
 
     <div class="container pt-5">
-        <p class="display-7 bg-purple border border-primary p-1 text-light" style="border-radius:10px;">Clique em um agendamento para executar o reagendamento</p>
+        <p class="display-7 bg-purple border border-primary p-3 text-light" style="border-radius:10px;">Clique em um agendamento para executar o reagendamento</p>
     </div>
 
     <div class="container text-center">
 
+    <div class="card p-3">
     <table  class='table table-dark table-hover' >
         <tr>
         <th>Serviço agendado</th> <th>Dia agendado</th><th>Horário</th><th>data</th><th></th>
@@ -68,12 +69,10 @@
     ?>
     </tr>
     </table>
-
     </div>
-            
-        
 
-</table>
+    <button type="button" class="btn btn-info mt-3"><a href="menu.php">Voltar</a></button>
+    </div>
 
 </body>
 

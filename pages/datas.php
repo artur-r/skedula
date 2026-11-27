@@ -13,7 +13,7 @@
 
 
   <div class="container pt-5">
-    <p class="display-7 bg-purple border border-primary p-1 text-light" style="border-radius:10px;">Perfeito! Primeiro, selecione o dia desejado</p>
+    <p class="display-7 bg-purple border border-primary p-3 text-light" style="border-radius:10px;">Perfeito! Primeiro, selecione o dia desejado</p>
 
     <?php
 

@@ -13,7 +13,8 @@
 
   <form action="">
     <div class="container pt-5">
-      <p class="display-7 bg-purple border border-primary p-1 text-light" style="border-radius:10px;">Olá! Seja bem vindo ao sistema de agendamento<br>Primeiro, selecione a opção desejada:</p>
+      <div class="card p-4">
+      <p class="display-7 bg-purple border border-primary p-3 text-light" style="border-radius:10px;">Olá! Seja bem vindo ao sistema de agendamento<br>Primeiro, selecione a opção desejada:</p>
 
       <form>
       <div class="d-grid gap-2">
@@ -25,6 +26,7 @@
 
       </div>
       </form>
+      </div>
 
     </div>
 

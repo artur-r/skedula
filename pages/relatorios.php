@@ -13,7 +13,7 @@
 
 
   <div class="container pt-5">
-    <p class="display-7 bg-purple border border-primary p-1 text-light" style="border-radius:10px;">Selecione um filtro para tirar um relatório</p>
+    <p class="display-7 bg-purple border border-primary p-3 text-light" style="border-radius:10px;">Selecione um filtro para tirar um relatório</p>
 
 
     <?php
@@ -21,15 +21,19 @@
     include_once("../function/conexao.php");
 
 
-  echo "<form action='../function/gerarrelatorio.php' method='get'>
+  echo "<form action='../function/gerarrelatorio.php' method='get' class='card p-4 mt-3'>
   
-  <label>Data inicial:</label>
-  <input type='date' name='datainicial' id=''>
+  <div class='mb-3'>
+  <label class='form-label'>Data inicial:</label>
+  <input type='date' class='form-control' name='datainicial' id=''>
+  </div>
 
-  <label>Data final:</label>
-  <input type='date' name='datafinal' id=''>
+  <div class='mb-3'>
+  <label class='form-label'>Data final:</label>
+  <input type='date' class='form-control' name='datafinal' id=''>
+  </div>
 
-      <button type='submit'>Gerar relatório</button>
+      <button type='submit' class='btn btn-primary'>Gerar relatório</button>
 
   </form>"
 

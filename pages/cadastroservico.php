@@ -12,7 +12,7 @@
 <body class="bg-custom">
 
     <!-- Princial -->
-    <div class="container mt-5 p-5 border border-primary">
+    <div class="container mt-5 p-5 border border-primary card">
 
         <div class="d-grid gap-3 col-6 mx-auto">
             <?php
@@ -33,7 +33,7 @@
 
                 <div class="mb-3">
                     <label for="nomeServico">Nome do serviço:</label>
-                    <input type="text" name="nomeServico" id="">
+                    <input type="text" class="form-control" name="nomeServico" id="">
                 </div>
                 <div class="mb-3">
                     <label for="selectDuracao">Duração do serviço:</label>
@@ -56,7 +56,7 @@
 
                 <div class="mb-3">
                     <label for="precoServico">Preço do serviço</label>
-                    <input type="number" name="precoservico" id="">
+                    <input type="number" class="form-control" name="precoservico" id="">
                 </div>
 
                 <div class="input-group mb-3">

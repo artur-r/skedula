@@ -13,10 +13,10 @@
 
   <div class="container pt-5">
 
-    <form action="function/login.php" method="POST">
+    <form action="function/login.php" method="POST" class="card p-4">
 
-      <p class="display-7 bg-purple border border-primary p-1 text-light" style="border-radius:10px;">Olá! Seja bem vindo ao sistema de agendamento.</p>
-      <p class="display-7 bg-purple border border-primary p-1 text-light" style="border-radius:10px;">Antes de iniciarmos seu atendimento por favor, me informe:</p>
+      <p class="display-7 bg-purple border border-primary p-3 mb-3 text-light" style="border-radius:10px;">Olá! Seja bem vindo ao sistema de agendamento.</p>
+      <p class="display-7 bg-purple border border-primary p-3 mb-4 text-light" style="border-radius:10px;">Antes de iniciarmos seu atendimento por favor, me informe:</p>
 
       <div class="mb-3">
         <div class="mb-3">
